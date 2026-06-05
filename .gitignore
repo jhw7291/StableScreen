@@ -1,0 +1,46 @@
+# ── Python ──
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Virtual Environment ──
+venv/
+.venv/
+
+# ── Generated Data (auto-created on first run) ──
+*.db
+*.xlsx
+
+# ── IDE ──
+.vscode/
+.idea/
+
+# ── Draft Documents (not part of the release) ──
+function.md
+ACADEMIC_PRESENTATION_CN.md
+ACADEMIC_REPORT.md
+CODE_STRUCTURE.md
+FINAL_REVIEWER_ASSESSMENT.md
+REVIEWER_REPORT.md
+RESEARCH_BACKGROUND_AND_INNOVATIONS.md
+STABLESCREEN_WHITEPAPER.md
+
+# ── Unused Python Files (not needed by core.py) ──
+janus_agent/agents/
+janus_agent/llm/
+janus_agent/tools/
+janus_agent/app.py
+janus_agent/cli/
+janus_agent/semiconductor_agent.py
+janus_agent/stability_agent.py
+
+# ── Empty data directory ──
+data/
+
+# ── Tests that import excluded modules ──
+tests/test_agent.py
+tests/test_tools.py

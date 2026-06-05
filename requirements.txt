@@ -1,0 +1,24 @@
+# JanusAgent - LLM-driven Janus 2D Semiconductor Discovery Agent
+# No GPU required. All computation is pre-computed in databases.
+# The self-contained core (core.py) only needs these minimal dependencies.
+
+# Core (required)
+pandas>=1.2.0          # Database query results as DataFrames
+openpyxl>=3.0.0         # Application requirements Excel table
+pyyaml>=5.0             # Optional YAML config support
+
+# Optional: LangChain-based agent (richer ReAct integration)
+# langchain>=0.1.0,<0.3.0
+# langchain-openai>=0.1.0
+# langchain-community>=0.1.0
+
+# Optional: Web interface
+# streamlit>=1.28.0
+
+# Optional: ChromaDB-based literature search (better than built-in keyword search)
+# chromadb>=0.4.0
+# sentence-transformers>=2.2.0
+
+# Optional: Better terminal output
+# rich>=13.0.0
+# tiktoken>=0.5.0
